@@ -1,0 +1,7 @@
+build_out/
+out/
+.idea/
+*.iml
+*.class
+*.jar
+vowguard_data/
